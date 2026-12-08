@@ -1,0 +1,2 @@
+#include "Lesson.h"
+int main(){ Lecture a("Programming"); LabLesson b("OOP",24); printItem(a); printItem(b); Schedule s; s.add(std::make_unique<Lecture>(a)); s.add(std::make_unique<LabLesson>(b)); s.add(std::make_unique<Lecture>("Math")); s.print(); std::cout<<"Total duration: "<<s.totalDuration()<<" min\nLongest: "<<s.longest()->describe()<<"\nSmall groups: "<<s.filter([](const Lesson& p){return p.capacity()<30;}).size()<<'\n'; s.clear(); }
