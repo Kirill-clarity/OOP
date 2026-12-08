@@ -1,0 +1,16 @@
+ctor Global live=1
+--- start main ---
+ctor Automatic live=2
+ctor Inner live=3
+dtor Inner live=2
+ctor Local static live=3
+ctor Forgotten live=4
+ctor Owned live=5
+ctor Vector live=6
+--- end main ---
+dtor Vector live=5
+dtor Owned live=4
+dtor Forgotten live=3
+dtor Automatic live=2
+dtor Local static live=1
+dtor Global live=0
