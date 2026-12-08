@@ -1,0 +1,15 @@
+=================================================================
+==1067==ERROR: AddressSanitizer: heap-use-after-free on address 0x507000000090 at pc 0x55db9a2a34c7 bp 0x7fffc3f496a0 sp 0x7fffc3f49698
+READ of size 8 at 0x507000000090 thread T0
+    #0 0x55db9a2a34c6 in Broken::~Broken() /mnt/data/lab4_variant3/src/broken.cpp:2
+    #1 0x55db9a2a32f6 in main /mnt/data/lab4_variant3/src/broken.cpp:3
+    #2 0x7feac468bca7  (/lib/x86_64-linux-gnu/libc.so.6+0x29ca7) (BuildId: c495b62edadd6c356265942ec1282d98058a7b41)
+    #3 0x7feac468bd64 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x29d64) (BuildId: c495b62edadd6c356265942ec1282d98058a7b41)
+    #4 0x55db9a2a3140 in _start (/tmp/lab4asan/broken_demo+0x2140) (BuildId: 31d4f5f795ceb5a7ba2d56c8b83f9f54d6eefddf)
+
+0x507000000090 is located 0 bytes inside of 72-byte region [0x507000000090,0x5070000000d8)
+freed by thread T0 here:
+    #0 0x7feac52e47a8 in operator delete[](void*, unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:167
+    #1 0x55db9a2a36d6 in Broken::~Broken() /mnt/data/lab4_variant3/src/broken.cpp:2
+    #2 0x55db9a2a32ea in main /mnt/data/lab4_variant3/src/broken.cpp:3
+    #3 0x7feac468bca7  (/lib/x86_64-linux-gnu/libc.so.6+0x29ca7) (BuildId: c495b62edadd6c356265942ec1282d98058a7b41)
