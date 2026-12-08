@@ -1,0 +1,24 @@
+Internal ctest changing into directory: /tmp/lab8baseline
+Test project /tmp/lab8baseline
+    Start 1: templates_0
+1/9 Test #1: templates_0 ......................   Passed    0.00 sec
+    Start 2: templates_1
+2/9 Test #2: templates_1 ......................   Passed    0.00 sec
+    Start 3: templates_2
+3/9 Test #3: templates_2 ......................   Passed    0.00 sec
+    Start 4: templates_3
+4/9 Test #4: templates_3 ......................   Passed    0.00 sec
+    Start 5: templates_4
+5/9 Test #5: templates_4 ......................   Passed    0.00 sec
+    Start 6: templates_5
+6/9 Test #6: templates_5 ......................   Passed    0.00 sec
+    Start 7: templates_6
+7/9 Test #7: templates_6 ......................   Passed    0.00 sec
+    Start 8: templates_7
+8/9 Test #8: templates_7 ......................   Passed    0.00 sec
+    Start 9: templates_8
+9/9 Test #9: templates_8 ......................   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 9
+
+Total Test time (real) =   0.02 sec
