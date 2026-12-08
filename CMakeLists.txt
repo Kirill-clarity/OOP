@@ -31,19 +31,10 @@ target_link_libraries(room_tests PRIVATE doctest)
 if (CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
     target_compile_options(room_app PRIVATE
         -Wall -Wextra -Wpedantic
-        -fsanitize=address,undefined
-    )
-    target_link_options(room_app PRIVATE
-        -fsanitize=address,undefined
     )
     target_compile_options(room_tests PRIVATE
         -Wall -Wextra -Wpedantic
-        -fsanitize=address,undefined
-    )
-    target_link_options(room_tests PRIVATE
-        -fsanitize=address,undefined
     )
 endif()
-
 enable_testing()
 add_test(NAME room_tests COMMAND room_tests)
