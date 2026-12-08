@@ -1,0 +1,5 @@
+"CS" "Petrenko" "201" 2 80
+"CS" "Petrenko" "201" 2 80
+"English" "Bondar" "103" 3 80
+"Math" "Ivanenko" "101" 1 40
+"Physics" "Koval" "102" 1 80
